@@ -1,0 +1,6 @@
+/app/obj/Debug/net8.0/TypeChecker.GeneratedMSBuildEditorConfig.editorconfig
+/app/obj/Debug/net8.0/TypeChecker.AssemblyInfoInputs.cache
+/app/obj/Debug/net8.0/TypeChecker.AssemblyInfo.cs
+/app/obj/Debug/net8.0/TypeChecker.csproj.CoreCompileInputs.cache
+/app/obj/Debug/net8.0/TypeChecker.sourcelink.json
+/app/obj/Debug/net8.0/TypeChecker.csproj.AssemblyReference.cache
